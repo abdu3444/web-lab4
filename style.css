@@ -57,3 +57,8 @@ button {
   text-decoration: line-through;
   color: #999;
 }
+
+.counter {
+  font-size: 0.9em;
+  color: #2e7d32;
+}

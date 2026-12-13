@@ -9,6 +9,7 @@ const taskList = document.getElementById('taskList');
 const statusMessage = document.getElementById('statusMessage');
 const addForm = document.getElementById('addTaskForm');
 const newTitleInput = document.getElementById('newTaskTitle');
+const taskCounter = document.getElementById('taskCounter');
 
 function setStatus(text, isError = false) {
   statusMessage.textContent = text;
@@ -43,7 +44,13 @@ function createTaskElement(task) {
   return div;
 }
 
+function updateCounter() {
+  const done = manager.tasks.filter((t) => t.completed).length;
+  taskCounter.textContent = `${done} of ${manager.tasks.length} tasks completed`;
+}
+
 function renderTasks() {
+  updateCounter();
   // remove old elements
   while (taskList.firstChild) {
     taskList.removeChild(taskList.firstChild);
