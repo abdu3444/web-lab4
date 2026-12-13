@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Task Dashboard</h1>
+
+    <div class="toolbar">
+      <button id="loadTasksBtn">Load Tasks</button>
+    </div>
+
+    <form id="addTaskForm" class="add-form">
+      <input type="text" id="newTaskTitle" placeholder="New task title" required>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <p id="statusMessage"></p>
+    <div id="taskList"></div>
+  </main>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
